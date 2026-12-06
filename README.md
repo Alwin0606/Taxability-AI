@@ -1,4 +1,4 @@
-# TAXABILITY AI
+ # TAXABILITY AI
 
 <p align="center">
   <img src="https://img.shields.io/badge/TAXABILITY-AI-0F766E?style=for-the-badge&logo=python&logoColor=white"/>
